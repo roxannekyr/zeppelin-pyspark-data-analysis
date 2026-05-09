@@ -5,7 +5,7 @@
 ![Apache Zeppelin](https://img.shields.io/badge/Apache%20Zeppelin-1A73E8?style=for-the-badge&logo=apache&logoColor=white)
 ![SQL](https://img.shields.io/badge/Spark%20SQL-CC2927?style=for-the-badge&logo=databricks&logoColor=white)
 
-> **Goal:** Identify the most prolific author on Medium — by name and email — using distributed data processing with PySpark on Apache Zeppelin.
+> **Goal:** Identify the most prolific author on Medium - by name and email - using distributed data processing with PySpark on Apache Zeppelin.
 
 ---
 
