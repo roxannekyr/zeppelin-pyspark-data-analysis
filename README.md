@@ -114,8 +114,4 @@ result.show()
 - **Remote Data Ingestion** — Cluster-safe file loading via `SparkFiles`
 - **Aggregation & Ranking** — `GROUP BY`, `COUNT`, `ORDER BY`, `LIMIT` patterns for top-N analysis
 
-
-
 ---
-
-*Built as part of a Big Data Engineering exercise using Apache Spark and Zeppelin.*
