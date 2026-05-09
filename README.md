@@ -13,8 +13,8 @@
 
 Given two relational datasets from a simulated Medium platform:
 
-- **Authors Table** — author IDs, first/last names, and emails
-- **Posts Table** — post IDs, author IDs, and article titles
+- **Authors Table** : author IDs, first/last names, and emails
+- **Posts Table** : post IDs, author IDs, and article titles
 
 **Find:** The author with the highest number of published posts, along with their contact email.
 
