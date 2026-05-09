@@ -60,7 +60,7 @@ Raw CSV (GitHub Gist)
 
 ## Data Sources
 
-Both datasets are sourced remotely at runtime — no local files required.
+Both datasets are sourced remotely at runtime. No local files required.
 
 | Dataset | Fields |
 |---|---|
@@ -113,5 +113,3 @@ result.show()
 - **Schema Exploration** — Using `printSchema()` and `.show()` for data validation
 - **Remote Data Ingestion** — Cluster-safe file loading via `SparkFiles`
 - **Aggregation & Ranking** — `GROUP BY`, `COUNT`, `ORDER BY`, `LIMIT` patterns for top-N analysis
-
----
